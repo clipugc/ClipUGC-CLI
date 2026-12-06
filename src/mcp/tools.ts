@@ -485,8 +485,9 @@ export const TOOLS: readonly ToolDefinition[] = [
     name: 'list_hooks',
     title: 'Suggest hook texts',
     description:
-      'Get AI-suggested hook texts (the short attention-grabbing line burned over a UGC video). Same as `clipugc hooks suggest`. ' +
-      'Pass context describing the app for tailored hooks. Pick one (max 150 chars) and pass it as hook to merge_ad. ' +
+      'Get AI-suggested hook texts (the on-screen line over a UGC video, typed like a text to a friend by someone from the app\'s audience). Same as `clipugc hooks suggest`. ' +
+      'Pass context describing the app and who it is for. Pick one (max 150 chars) and pass it as hook to merge_ad. ' +
+      'If you write your own: mostly lowercase, one specific gripe or habit from the audience\'s life, never a claim of using the app, never a benefit pitch. ' +
       'Costs no credits.',
     inputSchema: {
       context: z.string().optional().describe('Describe the app, e.g. "my app is a habit tracker" (same as --context).'),

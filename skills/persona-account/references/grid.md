@@ -79,7 +79,7 @@ Whatever the posting rhythm, the manifest is the clock: `posts[].date` plus the 
 - Written in `persona.voice`, 1–2 lines, lowercase or sentence case, first person.
 - Concrete beats clever: "week 6, still not shredded" over "consistency is key".
 - No hashtag walls; 2–4 tags if the user wants them.
-- A caption is not a hook. Hook text is the burned-in overlay on a **promo post** and follows ugc-director's `references/hooks.md` (≤8 words, on the first frame, passed as `--hook` to `videos merge`). Organic posts have captions only.
+- A caption is not a hook. Hook text is the burned-in overlay on a **promo post** and follows ugc-director's `references/hooks.md` (typed like a text to a friend, mostly 45 to 100 characters, on the first frame, passed as `--hook` to `videos merge`). Organic posts have captions only.
 - Never write a caption that implies the person spoke on camera, the clips are silent by design.
 
 ## Grid audit checklist

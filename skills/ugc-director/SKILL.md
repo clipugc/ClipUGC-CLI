@@ -13,7 +13,7 @@ The winning format is the **silent reaction video**: an authentic-looking creato
 ## Reference files (read the ones you need)
 
 - `references/formats.md`: the 12 reaction archetypes, video anatomy/timing (15–30s), visual style rules, A/B discipline.
-- `references/hooks.md`: hook text formula library by category, mapped to archetypes; CTA lines.
+- `references/hooks.md`: the hook line standard (voice, shapes with examples, hard rules, mood pairing, rewrite checklist); closing lines.
 - `references/prompts.md`: copy-paste `--scene` look prompts and `--prompt` reaction-clip prompts per archetype; failure modes and fixes.
 - `references/casting.md`: who converts per app category, with ready `--description` strings and a library of ready-made attractive castings; plus the persona-account recipe (one influencer, many posts) and casting tests.
 - `references/reactions.md`: the wider emotional palette: ~30 silent reactions across 9 families (affection, sulk, playful, sass, anxious, cozy…). Read it when the 12 promo archetypes are too shock-shaped for the niche, or when a persona grid needs a feeling it has not used yet.
@@ -32,7 +32,7 @@ Extract from the user (ask only for what's missing):
 Using the references, propose a one-page plan:
 1. **Casting**: character description from casting.md matched to the category's paying user.
 2. **Archetype**: one reaction archetype from formats.md (AI-safe default: Deadpan Stare, Smirk, Side-Eye, or Jaw-Drop).
-3. **Hooks**: 2–3 hook texts from hooks.md formulas, filled with the app's specifics. Optionally blend with `clipugc hooks suggest --context "…"`.
+3. **Hooks**: 2–3 hook lines written to hooks.md: typed like a text to a friend by one person of the app's audience, each a different shape and mood. Start from `clipugc hooks suggest --context "…"` (it already returns this style) or write your own.
 4. **Look scene**: setting matched to archetype + wardrobe (prompts.md), composed with headroom for hook text.
 5. **Video structure**: hook 0–3s (face) → demo 5–15s (their recording) → CTA (formats.md anatomy).
 6. **Credit budget**: per variant: look 2 + clip 7 (5s image-to-video; 13 for a 10s clip, 9 for a scene-staged one) + finished video 0 (adding the recording and hook is free) = ~9 credits. State the total and check `clipugc credits` covers it (costs are duration-aware, read the live values rather than assuming).
@@ -86,6 +86,6 @@ When asked to iterate on an earlier video (new hook, new archetype, more looks),
 3. **5-second clips.** One reaction beat, held ending, that's the cut point into the demo. 10s only for a real emotional arc.
 4. **Looks must read as phone selfies**: natural skin texture, slight grain, off-center, believable clutter. Never "beautiful/stunning/8k/cinematic".
 5. **Headroom**: compose the subject in the lower two-thirds so the hook text has space. No push-in on clips that need top text.
-6. **Hook ≤8 words**, native lowercase tone, on the first frame.
+6. **Hook line** on the first frame, in the hooks.md voice: mostly lowercase, one specific gripe or habit from the audience's life, mostly 45 to 100 characters (max 110), never a testimonial, never the app's name.
 7. **A failed generation is stochastic**: `retry` once before changing the prompt.
 8. Remind the user to add a trending/ambient audio bed and platform-native captions when posting, and to disclose the paid promotion properly (TikTok Branded Content toggle / FTC).

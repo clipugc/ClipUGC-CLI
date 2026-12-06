@@ -13,18 +13,18 @@ Why silent-reaction formats dominate TikTok app promo videos, and the exact prod
 
 ## The 12 reaction archetypes
 
-Pick ONE per video. Each maps to hook categories (see hooks.md) and has ready-made generation prompts (see prompts.md).
+Pick ONE per video. Each pairs with a hook mood (see hooks.md) and has ready-made generation prompts (see prompts.md).
 
 | # | Archetype | What it looks like | Emotion | Best for |
 |---|-----------|-------------------|---------|----------|
-| 1 | **Smirk** ("I know something you don't") | One-sided smile, direct eye contact, slight head tilt while hook text types out | Curiosity / secrecy | Secret-tool hooks ("apps that feel illegal to know"); AI & photo apps |
+| 1 | **Smirk** ("I know something you don't") | One-sided smile, direct eye contact, slight head tilt while hook text types out | Curiosity / secrecy | Smug, in-the-know lines ("dont tell other … u saw this 🤫"); AI & photo apps |
 | 2 | **Jaw-Drop** | Eyes widen, mouth opens, hand rises toward face at a result | Disbelief | Result-reveal videos: AI output, before/after, "watch what this app did" |
 | 3 | **Hand-Over-Mouth** | Palm clamps over mouth, eyebrows up, slower, more "genuine" than jaw-drop | Disbelief | Scandalous/secret angles (dating-safety, "what they don't tell you" finance) |
-| 4 | **Crying Girl / Emotional Confession** | Tears or post-cry face, bed or car setting, slow head-shake; text overlay carries the entire story, zero dialogue | Relief / sadness | "This app saved me" arcs: mental health, habit, dating-safety, debt recovery |
-| 5 | **Side-Eye Skeptic → Convinced** | Squint, glance away, look back impressed | Disbelief → relief | Overcoming skepticism in hyped categories (AI, finance); "I thought it was fake" |
-| 6 | **Point-at-Text** | Silently points at floating text beside/above their head | Curiosity | Listicle videos ("3 apps that…"), feature stacks; also as the CTA exit gesture |
-| 7 | **Head-Shake** ("why did nobody tell me") | Slow head shake, mock disappointment, glance at ceiling | Relief + regret | "I've been doing this manually for years", productivity, utility apps |
-| 8 | **Deadpan POV Stare** | Motionless direct-to-camera stare while a long text overlay tells the story. Viewer reads; face holds | Ambiguous tension | "POV:" hooks, relatable-pain hooks. Cheapest to produce; ideal for AI characters |
+| 4 | **Crying Girl / Emotional Confession** | Tears or post-cry face, bed or car setting, slow head-shake; text overlay carries the entire story, zero dialogue | Relief / sadness | Sad confession lines about the problem ("literally been … for N years 😭"): mental health, habit, dating-safety, debt recovery |
+| 5 | **Side-Eye Skeptic → Convinced** | Squint, glance away, look back impressed | Disbelief → relief | Disbelief lines in hyped categories (AI, finance): "wait… u can …???" |
+| 6 | **Point-at-Text** | Silently points at floating text beside/above their head | Curiosity | Long lines the viewer has to read, feature stacks; also as the CTA exit gesture |
+| 7 | **Head-Shake** ("why did nobody tell me") | Slow head shake, mock disappointment, glance at ceiling | Relief + regret | "why did no one tell me …", a quoted bad habit; productivity, utility apps |
+| 8 | **Deadpan POV Stare** | Motionless direct-to-camera stare while a long text overlay tells the story. Viewer reads; face holds | Ambiguous tension | Bored and annoyed lines ("me bc …", the one "pov:" of a set). Cheapest to produce; ideal for AI characters |
 | 9 | **Nod-Along** ("that's actually useful") | Small approving nods, raised eyebrows, half-smile | Approval | Mid-roll reaction beat over the demo; end-of-video proof beat |
 | 10 | **Speed-Shock** | Physical recoil / double-take at how fast the app did the thing | Speed surprise | AI generation apps, editors, "wait, it's already done?" |
 | 11 | **Mid-Task Glance-Up** | Caught doing the chaotic thing (desk mess, gym, kitchen), knowing glance at camera | Relatability | Casting-matched videos (e.g. busy mom + fitness app) |
@@ -43,9 +43,9 @@ AI-character guidance: prefer archetypes 1, 2, 5, 6, 7, 8, 9, 10 (curiosity/disb
 
 | Segment | 15s cut | 30s cut | Content |
 |---------|---------|---------|---------|
-| **Hook** | 0–2s | 0–3s | Face + reaction + text overlay ON FIRST FRAME (≤5 words) |
+| **Hook** | 0–2s | 0–3s | Face + reaction + the hook line ON FIRST FRAME (one line typed like a text to a friend, mostly 45 to 100 characters, see hooks.md) |
 | **Problem/setup** | 2–4s | 2–5s | Relatable pain, still on face |
-| **Reveal** | 4–6s | 5–10s | "then I found this", cut into the app |
+| **Reveal** | 4–6s | 5–10s | Snap cut into the app. The footage answers the line, no text claims anything |
 | **Demo (screen recording)** | 6–12s | 10–20s | Real UI, ONE killer feature, result shown fast |
 | **Proof beat** | (folded into the demo) | 20–25s | Cut back to face: nod-along or speed-shock |
 | **CTA** | last 2–3s | last 3–5s | Soft, peer-to-peer ("check it out if you deal with this too") |
@@ -60,7 +60,7 @@ AI-character guidance: prefer archetypes 1, 2, 5, 6, 7, 8, 9, 10 (curiosity/disb
 - Front-facing selfie cam or handheld look. Smartphone-quality footage outperforms polished brand video (~22%).
 - Settings: bedroom (bed = crying/confession), parked car (confession/rant), bathroom mirror, kitchen, street. Believable clutter = credibility.
 - Imperfection is the feature: slightly off framing, natural light, no studio polish. Avoid "introducing…/revolutionary" language and logo-heavy first frames.
-- 9:16 vertical only. Keep text inside safe zones (top/bottom thirds). Hook text ≤5 words on the first frame.
+- 9:16 vertical only. Keep text inside safe zones (top/bottom thirds). The hook line is on the first frame. It can run long (up to 110 characters), so leave headroom.
 - Design for mute, ship with sound: non-talking ≠ silent upload, add a trending/ambient audio bed in post.
 
 ## Testing discipline

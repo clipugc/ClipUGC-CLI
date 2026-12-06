@@ -255,7 +255,7 @@ clipugc videos create --image <lookId> --duration 5 --wait \
   --prompt "Handheld selfie framing, slight drift. Her expression gradually shifts from neutral to amazed, eyebrows rise, eyes widen, lips part slightly in a silent gasp, then she breaks into a delighted grin and holds it, looking straight into the camera. Hair moves subtly. No talking."
 
 # 3. Add your app recording and a hook. Free, so test as many hooks as you like.
-clipugc videos merge <videoId> --app-video ./screenrec.mp4 --hook "nobody talks about this app" --wait
+clipugc videos merge <videoId> --app-video ./screenrec.mp4 --hook "me bc i said i'd start monday and its thursday 😩" --wait
 
 # 4. Download the finished video by its own id (merged_video_id), not the clip id.
 clipugc finished download <videoId> -o ugc-video.mp4
@@ -353,10 +353,10 @@ Handheld selfie framing, slight wobble. She exhales through her nose, shakes her
 every video and let the platform pick:
 
 ```
-nobody talks about this app
-why did nobody tell me
-I stopped paying for 4 apps
-POV: you finally organised your week
+me bc i said i'd start monday and its thursday 😩
+literally been rewriting the same to do list for 3 years
+wait… it plans the whole week from one voice note???
+“i'll sort my calendar out on sunday” 💀
 ```
 
 ## How it compares

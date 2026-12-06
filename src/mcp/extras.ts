@@ -117,7 +117,9 @@ export function registerExtras(server: McpServer): void {
             type: 'text',
             text:
               `Call list_hooks with this context: ${app}\n` +
-              'Then pick the three strongest lines, say why each works in one sentence, and keep every line under 150 characters.',
+              'Then pick the three strongest lines and say why each works in one sentence. A strong line reads like a text to a friend from one person of the app\'s audience: ' +
+              'mostly lowercase, one specific gripe, habit or tease from their life, mostly 45 to 100 characters. ' +
+              'Drop any line that claims to use the app, names it, states a benefit or reads like a slogan. Keep every line under 150 characters.',
           },
         },
       ],

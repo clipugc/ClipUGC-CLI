@@ -27,7 +27,7 @@ Use `ugc-director` when the user says "make a video for my app". Use this skill 
 Borrow, never restate:
 
 - **Command syntax, credit costs, prerequisites, the `clipugc/` workspace and `influencer.json`** → the `clipugc` skill.
-- **Reaction archetypes (the 12), clip `--prompt` text, look `--scene` text, hook formulas** → the `ugc-director` skill and its `references/formats.md`, `references/prompts.md`, `references/hooks.md`. Copy clip prompts VERBATIM; do not write your own reaction prompts here.
+- **Reaction archetypes (the 12), clip `--prompt` text, look `--scene` text, hook line rules** → the `ugc-director` skill and its `references/formats.md`, `references/prompts.md`, `references/hooks.md`. Copy clip prompts VERBATIM; do not write your own reaction prompts here.
 - **The emotional palette for an ongoing grid** → ugc-director's `references/reactions.md`, ~30 silent reactions across 9 families (affection, longing, sulk, playful, sass, anxious, cozy, warmth, shock). This is the file this skill leans on most: the 12 promo archetypes are shock-and-curiosity shaped, and a grid built only from those reads as a bot. Real creator accounts run mostly on the soft families with a jaw-drop as punctuation.
 
 The silent format is the same one `ugc-director` enforces. Its directing rule 1, verbatim:

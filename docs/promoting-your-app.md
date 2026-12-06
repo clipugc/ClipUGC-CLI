@@ -18,7 +18,7 @@ clipugc videos create --image <lookId> --duration 5 --wait --json \
 #    the ONE thing worth showing, the result, not the onboarding.
 clipugc videos merge <videoId> --wait --json \
   --app-video ./screenrec.mp4 \
-  --hook "nobody talks about this app"
+  --hook "me bc i said i'd start monday and its thursday 😩"
 
 # 4. Download the finished video by its own id (merged_video_id), not the clip id.
 clipugc finished download <videoId> -o ugc-video.mp4
@@ -30,8 +30,8 @@ you have:
 
 ```bash
 clipugc hooks suggest --context "habit tracker app that makes streaks addictive"
-clipugc videos merge <videoId> --app-video ./screenrec.mp4 --hook "I stopped paying for 4 apps" --wait
-clipugc videos merge <videoId> --app-video ./screenrec.mp4 --hook "why did nobody tell me" --wait
+clipugc videos merge <videoId> --app-video ./screenrec.mp4 --hook "literally been restarting the same 3 day streak for 2 years 😭" --wait
+clipugc videos merge <videoId> --app-video ./screenrec.mp4 --hook "wait… the streak app knows i skipped yesterday???" --wait
 ```
 
 **Or just ask Claude Code**, which does all of the above and picks the archetype,

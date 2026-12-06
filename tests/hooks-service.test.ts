@@ -9,14 +9,14 @@ function fakeApi(post: ReturnType<typeof vi.fn>) {
 describe('suggestHooks', () => {
   it('posts the context and returns data.hooks', async () => {
     const { api, post } = fakeApi(
-      vi.fn().mockResolvedValue({ hooks: ['Stop scrolling!', 'This app changed my mornings'] }),
+      vi.fn().mockResolvedValue({ hooks: ['me bc i said monday and its thursday 😩', 'literally been snoozing the same alarm for 3 years'] }),
     );
     const result = await suggestHooks(api, 'my app is a habit tracker');
     expect(post).toHaveBeenCalledWith('/character-videos/hook-suggestions', {
       body: { context: 'my app is a habit tracker' },
     });
-    expect(result.hooks).toEqual(['Stop scrolling!', 'This app changed my mornings']);
-    expect(result.raw).toEqual({ hooks: ['Stop scrolling!', 'This app changed my mornings'] });
+    expect(result.hooks).toEqual(['me bc i said monday and its thursday 😩', 'literally been snoozing the same alarm for 3 years']);
+    expect(result.raw).toEqual({ hooks: ['me bc i said monday and its thursday 😩', 'literally been snoozing the same alarm for 3 years'] });
   });
 
   it('omits context when not provided or blank', async () => {

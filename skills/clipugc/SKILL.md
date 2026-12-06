@@ -118,7 +118,7 @@ Rules:
    clipugc videos download 91 -o clipugc/influencers/12-isabella-romero/clips/91-i2v-5s.mp4
    # `videos merge 91 …` returns a finished video with its own id (merged_video_id, e.g. 121).
    # Download it by that id into finished/:
-   clipugc finished download 121 -o clipugc/influencers/12-isabella-romero/finished/121-fixed-my-morning-routine.mp4
+   clipugc finished download 121 -o clipugc/influencers/12-isabella-romero/finished/121-snoozing-the-same-alarm.mp4
    ```
 
 Compact `influencer.json` shape (extend as needed, keep these fields):
@@ -137,7 +137,7 @@ Compact `influencer.json` shape (extend as needed, keep these fields):
     { "id": 91, "mode": "i2v", "duration": 5, "prompt": "…a smirk slowly spreads, lips closed…", "source_image_id": 87, "file": "clips/91-i2v-5s.mp4", "status": "completed", "merged": true }
   ],
   "finished": [
-    { "merged_video_id": 121, "video_id": 91, "hook_text": "this app fixed my morning routine", "app_video": "../../../assets/screenrec.mp4", "file": "finished/121-fixed-my-morning-routine.mp4", "status": "completed" }
+    { "merged_video_id": 121, "video_id": 91, "hook_text": "literally been snoozing the same 6am alarm for 3 years 😭", "app_video": "../../../assets/screenrec.mp4", "file": "finished/121-snoozing-the-same-alarm.mp4", "status": "completed" }
   ]
 }
 ```
@@ -182,15 +182,15 @@ Use `--json` on any command when you need to parse output, capture ids (characte
    ```bash
    clipugc videos create --image <imageId> --prompt "Handheld selfie framing, tiny wobble. Her eyebrows lift, eyes widen, a delighted grin slowly spreads, she nods twice holding eye contact. Lips closed, no talking. Hair moves subtly." --duration 5 --wait --json
    ```
-   Capture the video id (record it + the prompt in `influencer.json` before waiting). For archetype-specific reaction prompts (smirk, jaw-drop, crying, side-eye, deadpan…), hook formulas, and casting guidance, use the `ugc-director` skill, it turns an app idea into a full UGC video plan.
+   Capture the video id (record it + the prompt in `influencer.json` before waiting). For archetype-specific reaction prompts (smirk, jaw-drop, crying, side-eye, deadpan…), hook line rules, and casting guidance, use the `ugc-director` skill, it turns an app idea into a full UGC video plan.
 3. Get hook suggestions if the user doesn't have one:
    ```bash
    clipugc hooks suggest --context "my app is a habit tracker"
    ```
-   Let the user pick a hook (max 150 chars).
+   Let the user pick a hook (max 150 chars). Suggestions come typed like a text to a friend, mostly lowercase. Do not tidy them into Title Case or a benefit line, and never offer a line that claims the person uses the app.
 4. Add the app screen recording and the hook (free). Copy the recording into `clipugc/assets/` first so hook variants reuse it:
    ```bash
-   clipugc videos merge <videoId> --app-video clipugc/assets/screenrec.mp4 --hook "This app fixed my morning routine" --wait --json
+   clipugc videos merge <videoId> --app-video clipugc/assets/screenrec.mp4 --hook "literally been snoozing the same 6am alarm for 3 years 😭" --wait --json
    ```
    Capture `merged_video_id` from the output. That is the finished video id, and it is what every
    later `clipugc finished` command takes. Record it in the manifest's `finished` array immediately.

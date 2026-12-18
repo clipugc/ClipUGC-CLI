@@ -1,5 +1,7 @@
 # ClipUGC CLI
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-clipugc-clipugc-cli-f70c2323/badge.svg)](https://www.tensorblock.co/mcp/servers/github-clipugc-clipugc-cli-f70c2323)
+
 **[ClipUGC](https://clipugc.com/?utm_source=github-readme&utm_medium=integration&utm_campaign=agent-directories) makes UGC videos for mobile apps with an AI
 influencer who keeps the same face in every video, with your app's screen recording
 inside the finished 9:16 video.** This repo is its official CLI, local MCP server and
